@@ -1,6 +1,6 @@
 # 🧑‍⚕️ HeathCare AI Guardian — Preventive Health AI Platform 🍎
 
- HeathCare AI Guidance is a modern preventive health web app that helps users track vitals, run early disease detection using ML models (Parkinson’s, Brain Tumor, Alzheimer’s, and many more), and manage medical dashboards — all with a cohesive, mobile‑friendly UI.
+ HeathCare AI Guardian is a modern preventive health web app that helps users track vitals, run early disease detection using ML models (Parkinson’s, Brain Tumor, Alzheimer’s, and many more), and manage medical dashboards — all with a cohesive, mobile‑friendly UI.
 
 This repo includes:
 - Frontend (React) with responsive pages: Home, Login/Signup, Vitals, Early Detection, Predictions, Doctor Panel
